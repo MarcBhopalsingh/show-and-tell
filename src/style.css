@@ -1,0 +1,109 @@
+:root {
+	--bg: #fcfcfc;
+	--text: #1a1a1a;
+	--muted: #6b6b6b;
+	--accent: #1a1a1a;
+	--border: #e2e2e2;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	max-width: 65ch;
+	margin: 0 auto;
+	padding: 2rem 1.25rem;
+	font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	color: var(--text);
+	background: var(--bg);
+}
+
+header,
+footer {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.5rem 1rem;
+}
+
+header {
+	margin-bottom: 3rem;
+}
+
+nav {
+	display: flex;
+	gap: 1rem;
+}
+
+header a {
+	text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+	text-decoration: underline;
+}
+
+footer {
+	margin-top: 4rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--border);
+	color: var(--muted);
+	font-size: 0.9rem;
+}
+
+a {
+	color: var(--accent);
+}
+
+h1,
+h2,
+h3 {
+	line-height: 1.25;
+}
+
+h1 {
+	font-size: 1.75rem;
+}
+
+h2 {
+	font-size: 1.3rem;
+	margin-top: 2.5rem;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.9em;
+}
+
+pre {
+	overflow-x: auto;
+	padding: 1rem;
+	border: 1px solid var(--border);
+}
+
+time,
+.meta {
+	color: var(--muted);
+	font-size: 0.9rem;
+}
+
+.list {
+	list-style: none;
+	padding: 0;
+}
+
+.list li {
+	margin-bottom: 1.25rem;
+}
+
+.list p {
+	margin: 0.25rem 0 0;
+}

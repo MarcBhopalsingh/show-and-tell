@@ -1,47 +1,12 @@
 ---
 import { getCollection } from "astro:content";
-import Layout from "../../layouts/Layout.astro";
-import PostCard from "../../components/PostCard.astro";
-import { SITE } from "../../config";
+import Layout from "../../components/Layout.astro";
+import List from "../../components/List.astro";
 
-const posts = (await getCollection("blog"))
-	.filter((p) => !p.data.draft)
-	.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const posts = await getCollection("blog", ({ data }) => !data.draft);
 ---
 
-<Layout
-	title="Writing"
-	description={`Notes on software, hardware, and automation by ${SITE.author}.`}
->
-	<header class="container page-head">
-		<p class="eyebrow">Writing</p>
-		<h1>Notes &amp; essays</h1>
-		<p class="muted lead">
-			Thinking out loud about the things I build and the process of building them.
-		</p>
-	</header>
-
-	<section class="container list">
-		{posts.map((post) => <PostCard post={post} />)}
-	</section>
+<Layout title="Writing">
+	<h1>Writing</h1>
+	<List entries={posts} />
 </Layout>
-
-<style>
-	.page-head {
-		padding-block: var(--space-16) var(--space-8);
-		max-width: 48rem;
-	}
-
-	.page-head h1 {
-		margin-top: var(--space-3);
-	}
-
-	.lead {
-		font-size: var(--text-lg);
-		margin-top: var(--space-4);
-	}
-
-	.list {
-		max-width: var(--measure);
-	}
-</style>

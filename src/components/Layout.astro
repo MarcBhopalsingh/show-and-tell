@@ -1,0 +1,65 @@
+---
+import "../style.css";
+import {
+	SITE_AUTHOR,
+	SITE_DESCRIPTION,
+	SITE_EMAIL,
+	SITE_GITHUB,
+	SITE_LINKEDIN,
+} from "astro:env/client";
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const { title, description = SITE_DESCRIPTION } = Astro.props;
+const fullTitle = title ? `${title} — ${SITE_AUTHOR}` : SITE_AUTHOR;
+const links = [
+	{ href: "/projects", label: "Projects" },
+	{ href: "/blog", label: "Writing" },
+	{ href: "/about", label: "About" },
+];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content={description} />
+		<meta property="og:title" content={fullTitle} />
+		<meta property="og:description" content={description} />
+		<title>{fullTitle}</title>
+	</head>
+	<body>
+		<header>
+			<a href="/">{SITE_AUTHOR}</a>
+			<nav>
+				{
+					links.map(({ href, label }) => (
+						<a
+							href={href}
+							aria-current={
+								Astro.url.pathname.startsWith(href) ? "page" : undefined
+							}
+						>
+							{label}
+						</a>
+					))
+				}
+			</nav>
+		</header>
+		<main>
+			<slot />
+		</main>
+		<footer>
+			<span>&copy; {new Date().getFullYear()} {SITE_AUTHOR}</span>
+			<nav>
+				<a href={SITE_LINKEDIN}>LinkedIn</a>
+				<a href={SITE_GITHUB}>GitHub</a>
+				<a href={`mailto:${SITE_EMAIL}`}>Email</a>
+			</nav>
+		</footer>
+	</body>
+</html>

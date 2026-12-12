@@ -30,7 +30,7 @@ Drop a Markdown file into `src/content/projects/` or `src/content/blog/`. The fi
 ---
 # project
 title: My Project
-summary: One-line description shown on cards.
+summary: One-line description shown in lists.
 category: software # software | pi | automation
 tags: ["TypeScript"]
 date: 2026-05-30
