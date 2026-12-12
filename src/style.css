@@ -1,9 +1,11 @@
+/* Sanzo Wada, A Dictionary of Color Combinations, no. 296; bg is Sulpher Yellow cooled with Nile Blue */
 :root {
-	--bg: #fcfcfc;
-	--text: #1a1a1a;
-	--muted: #6b6b6b;
-	--accent: #1a1a1a;
-	--border: #e2e2e2;
+	color-scheme: light;
+	--bg: #dee9d0;
+	--text: #34454c;
+	--muted: #566666;
+	--accent: #71502f;
+	--border: #d8a37b;
 }
 
 *,
