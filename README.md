@@ -1,6 +1,8 @@
 # Show & Tell
 
-A personal portfolio built with [Astro](https://astro.build): software projects, Raspberry Pi builds, automations and writing. Live at [marcbhopalsingh-software.dev](https://marcbhopalsingh-software.dev).
+A personal portfolio built with [Astro](https://astro.build). 
+
+Live at [marcbhopalsingh-software.dev](https://marcbhopalsingh-software.dev).
 
 ## Getting started
 
