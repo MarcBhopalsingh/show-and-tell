@@ -11,12 +11,6 @@ export default defineConfig({
         access: "public",
         default: "Your Name",
       }),
-      SITE_DESCRIPTION: envField.string({
-        context: "client",
-        access: "public",
-        default:
-          "Software projects, hardware builds, automations, and writing.",
-      }),
       SITE_EMAIL: envField.string({
         context: "client",
         access: "public",

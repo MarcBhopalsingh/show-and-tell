@@ -2,7 +2,6 @@
 import "../style.css";
 import {
 	SITE_AUTHOR,
-	SITE_DESCRIPTION,
 	SITE_EMAIL,
 	SITE_GITHUB,
 	SITE_LINKEDIN,
@@ -13,7 +12,10 @@ interface Props {
 	description?: string;
 }
 
-const { title, description = SITE_DESCRIPTION } = Astro.props;
+const {
+	title,
+	description = "A place where I write about my software projects, hardware builds, home automation.",
+} = Astro.props;
 const fullTitle = title ? `${title} — ${SITE_AUTHOR}` : SITE_AUTHOR;
 const links = [
 	{ href: "/projects", label: "Projects" },

@@ -14,9 +14,9 @@ Other scripts: `build`, `preview`, `check` (type-check), `lint`.
 
 ## Configuration
 
-Site identity comes from env vars (`.env` locally, repo **Variables** in CI). Unset values fall back to the defaults in [`astro.config.mjs`](astro.config.mjs).
+Site identity comes from env vars (`.env` locally, `github-pages` environment variables in CI). Unset values fall back to the defaults in [`astro.config.mjs`](astro.config.mjs).
 
-`SITE_AUTHOR` · `SITE_DESCRIPTION` · `SITE_EMAIL` · `SITE_GITHUB` · `SITE_LINKEDIN`
+`SITE_AUTHOR` · `SITE_EMAIL` · `SITE_GITHUB` · `SITE_LINKEDIN`
 
 ## Deployment
 
