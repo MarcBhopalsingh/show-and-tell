@@ -12,4 +12,4 @@ Throughout the ups and the downs of my life and my career, a few things have rem
 
 I created this site as a virtual show & tell for myself. Once I've created a fun project, this becomes the place where I document its existence.
 
-[For what its worth, everything on this website is written by me, by hand - it would be a disservice to myself otherwise]
+For what its worth, everything on this website is written by me, by me (not by AI)

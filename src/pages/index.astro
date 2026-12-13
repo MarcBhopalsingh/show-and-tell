@@ -1,6 +1,5 @@
 ---
 import { getCollection } from "astro:content";
-import { SITE_AUTHOR } from "astro:env/client";
 import Layout from "../components/Layout.astro";
 import List from "../components/List.astro";
 
@@ -8,8 +7,7 @@ const projects = await getCollection("projects");
 ---
 
 <Layout>
-	<h1>{SITE_AUTHOR}</h1>
-	<p>A place where I write about my software projects, hardware builds, home automation.</p>
+	<p>A place where I write about my software projects, hardware builds & home automations</p>
 
 	<h2>Projects</h2>
 	<List projects={projects} limit={3} />

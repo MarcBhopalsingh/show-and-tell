@@ -1,16 +1,9 @@
 ---
-import { SITE_AUTHOR, SITE_EMAIL, SITE_GITHUB } from "astro:env/client";
 import Layout from "../components/Layout.astro";
-// The prose lives in Markdown; the greeting and contact line use the site's env identity.
 import { Content, frontmatter } from "../content/about.md";
 ---
 
 <Layout title="About" description={frontmatter.description}>
-	<h1>Hi, I'm {SITE_AUTHOR}.</h1>
+	<h1>About Me</h1>
 	<Content />
-	<p>
-		Want to say hi? Find me on
-		<a href={SITE_GITHUB}>GitHub</a> or drop a line at
-		<a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>.
-	</p>
 </Layout>
