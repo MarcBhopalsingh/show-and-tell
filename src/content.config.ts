@@ -4,10 +4,11 @@ import { z } from "astro/zod";
 
 const projects = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     title: z.string(),
+    // Optional thumbnail, e.g. `cover: ./plannet.png` next to the .md file.
+    cover: image().optional(),
     summary: z.string(),
-    category: z.enum(["software", "pi", "automation", "project"]),
     tags: z.array(z.string()).default([]),
     date: z.coerce.date(),
     featured: z.boolean().default(false),

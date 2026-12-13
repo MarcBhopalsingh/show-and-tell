@@ -30,7 +30,6 @@ Drop a Markdown file into `src/content/projects/`. The file name becomes the URL
 ---
 title: My Project
 summary: One-line description shown in lists.
-category: software # software | pi | automation
 tags: ["TypeScript"]
 date: 2026-05-30
 featured: true # optional

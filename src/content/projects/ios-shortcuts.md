@@ -1,7 +1,6 @@
 ---
 title: iOS Shortcuts
 summary: A collection of iOS shortcuts, integrations and more
-category: software
 date: 2025-11-20
 featured: true
 ---

@@ -103,7 +103,31 @@ time,
 }
 
 .list li {
-	margin-bottom: 1.25rem;
+	display: grid;
+	grid-template-columns: 84px minmax(0, 1fr);
+	gap: 1rem;
+	align-items: start;
+	margin-bottom: 1.5rem;
+}
+
+/* Thumbnail: the project's cover image, or a plain Wada chip when it has none */
+.thumb img,
+.thumb .chip {
+	display: block;
+	width: 84px;
+	height: 63px;
+	object-fit: cover;
+	border: 1px solid var(--border);
+}
+
+.thumb:hover img,
+.thumb:hover .chip {
+	border-color: var(--accent);
+}
+
+/* Placeholder until each project has its own thumbnail: Ochraceous Salmon from Wada no. 296 */
+.chip {
+	background: var(--border);
 }
 
 .list p {
