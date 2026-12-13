@@ -26,6 +26,8 @@ Every push to `main` builds and deploys to GitHub Pages via [`deploy.yml`](.gith
 
 ## Adding content
 
+The About page's text lives in [`src/content/about.md`](src/content/about.md). The greeting and contact line come from the env vars above.
+
 Drop a Markdown file into `src/content/projects/`. The file name becomes the URL slug. Frontmatter is validated by [`src/content.config.ts`](src/content.config.ts).
 
 ```md
