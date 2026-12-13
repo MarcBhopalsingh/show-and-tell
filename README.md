@@ -24,11 +24,10 @@ Every push to `main` builds and deploys to GitHub Pages via [`deploy.yml`](.gith
 
 ## Adding content
 
-Drop a Markdown file into `src/content/projects/` or `src/content/blog/`. The file name becomes the URL slug. Frontmatter is validated by [`src/content.config.ts`](src/content.config.ts).
+Drop a Markdown file into `src/content/projects/`. The file name becomes the URL slug. Frontmatter is validated by [`src/content.config.ts`](src/content.config.ts).
 
 ```md
 ---
-# project
 title: My Project
 summary: One-line description shown in lists.
 category: software # software | pi | automation
@@ -37,16 +36,5 @@ date: 2026-05-30
 featured: true # optional
 link: https://example.com # optional
 repo: https://github.com/you/my-project # optional
----
-```
-
-```md
----
-# blog post
-title: My Post
-description: Shown in the post list and meta tags.
-date: 2026-05-30
-tags: ["Notes"]
-draft: false # optional
 ---
 ```
