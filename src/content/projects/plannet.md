@@ -1,6 +1,7 @@
 ---
 title: Plannet
 summary: A simple TUI task tracker designed for developers.
+cover: ./plannet.svg
 date: 2025-11-20
 featured: true
 repo: https://github.com/MarcBhopalsingh/plannet

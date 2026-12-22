@@ -1,6 +1,7 @@
 ---
 title: iOS Shortcuts
 summary: A collection of iOS shortcuts, integrations and more
+cover: ./ios-shortcuts.svg
 date: 2025-11-20
 featured: true
 ---

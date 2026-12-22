@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import type { GetStaticPaths } from "astro";
+import { Image } from "astro:assets";
 import Layout from "../../components/Layout.astro";
 
 export const getStaticPaths = (async () => {
@@ -13,19 +14,25 @@ export const getStaticPaths = (async () => {
 
 const { project } = Astro.props;
 const { Content } = await render(project);
-const { title, summary, date, link, repo } = project.data;
+const { title, summary, cover, date, link, repo } = project.data;
 ---
 
 <Layout title={title} description={summary}>
 	<article>
-		<h1>{title}</h1>
-		<p class="meta">
-			<time datetime={date.toISOString()}>
-				{date.toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}
-			</time>
-			{link && <> · <a href={link}>Live</a></>}
-			{repo && <> · <a href={repo}>Source</a></>}
-		</p>
+		<div class="intro">
+			{cover && <Image src={cover} alt="" width={168} height={126} />}
+			<div>
+				<h1>{title}</h1>
+				<p>{summary}</p>
+				<p class="meta">
+					<time datetime={date.toISOString()}>
+						{date.toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}
+					</time>
+					{link && <> · <a href={link}>Live</a></>}
+					{repo && <> · <a href={repo}>Source</a></>}
+				</p>
+			</div>
+		</div>
 		<Content />
 	</article>
 </Layout>

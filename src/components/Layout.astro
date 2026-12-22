@@ -31,11 +31,18 @@ const links = [
 		<meta name="description" content={description} />
 		<meta property="og:title" content={fullTitle} />
 		<meta property="og:description" content={description} />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 		<title>{fullTitle}</title>
 	</head>
 	<body>
 		<header>
-			<a href="/">Home</a>
+			<a
+				href="/"
+				class="name"
+				aria-current={Astro.url.pathname === "/" ? "page" : undefined}
+			>
+				{SITE_AUTHOR}
+			</a>
 			<nav>
 				{
 					links.map(({ href, label }) => (

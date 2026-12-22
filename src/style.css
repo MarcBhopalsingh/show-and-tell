@@ -44,7 +44,11 @@ header a {
 	text-decoration: none;
 }
 
-nav a[aria-current="page"] {
+.name {
+	font-weight: 700;
+}
+
+header a[aria-current="page"] {
 	text-decoration: underline;
 }
 
@@ -125,11 +129,51 @@ time,
 	border-color: var(--accent);
 }
 
-/* Placeholder until each project has its own thumbnail: Ochraceous Salmon from Wada no. 296 */
 .chip {
 	background: var(--border);
 }
 
+.list li > div {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	column-gap: 0.75rem;
+}
+
 .list p {
+	flex-basis: 100%;
 	margin: 0.25rem 0 0;
+}
+
+.intro {
+	display: flex;
+	gap: 1.25rem;
+	align-items: center;
+	margin-bottom: 2rem;
+}
+
+.intro img {
+	flex: none;
+	border: 1px solid var(--border);
+}
+
+.intro h1,
+.intro p {
+	margin: 0;
+}
+
+.intro p {
+	margin-top: 0.25rem;
+}
+
+@media (max-width: 30rem) {
+	.intro {
+		gap: 1rem;
+		align-items: start;
+	}
+
+	.intro img {
+		width: 84px;
+	}
 }

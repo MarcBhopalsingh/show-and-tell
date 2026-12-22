@@ -28,7 +28,7 @@ const sorted = projects
 					<a href={`/projects/${id}`}>{data.title}</a>
 					<time datetime={data.date.toISOString()}>
 						{data.date.toLocaleDateString("en-US", {
-							dateStyle: "long",
+							dateStyle: "medium",
 							timeZone: "UTC",
 						})}
 					</time>
