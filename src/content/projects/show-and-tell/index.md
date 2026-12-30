@@ -36,4 +36,6 @@ I'm using Github Actions + Github Pages for:
 
 ## Design
 
-In addition to the tech stuff, I'm passionate about design and I
+In addition to the tech stuff, I'm passionate about design and aesthetics. The color palette, layout and navigation of
+this website are all handpicked by me. I refine the design on a regular basis as my taste evolves and maybe one day I can
+consider this site a finished product.
