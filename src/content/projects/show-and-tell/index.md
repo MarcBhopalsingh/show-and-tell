@@ -3,7 +3,6 @@ title: Show and Tell
 summary: The website you're using right now!
 cover: ./show-and-tell.svg
 date: 2026-05-30
-featured: true
 repo: https://github.com/MarcBhopalsingh/show-and-tell
 ---
 

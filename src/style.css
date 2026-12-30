@@ -114,9 +114,7 @@ time,
 	margin-bottom: 1.5rem;
 }
 
-/* Thumbnail: the project's cover image, or a plain Wada chip when it has none */
-.thumb img,
-.thumb .chip {
+.thumb img {
 	display: block;
 	width: 84px;
 	height: 63px;
@@ -124,13 +122,8 @@ time,
 	border: 1px solid var(--border);
 }
 
-.thumb:hover img,
-.thumb:hover .chip {
+.thumb:hover img {
 	border-color: var(--accent);
-}
-
-.chip {
-	background: var(--border);
 }
 
 .list li > div {

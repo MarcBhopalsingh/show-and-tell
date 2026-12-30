@@ -6,11 +6,9 @@ const projects = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
   schema: ({ image }) => z.object({
     title: z.string(),
-    cover: image().optional(),
+    cover: image(),
     summary: z.string(),
-    tags: z.array(z.string()).default([]),
     date: z.coerce.date(),
-    featured: z.boolean().default(false),
     link: z.url().optional(),
     repo: z.url().optional(),
   }),

@@ -18,11 +18,7 @@ const sorted = projects
 		sorted.map(({ id, data }) => (
 			<li>
 				<a href={`/projects/${id}`} class="thumb" tabindex="-1" aria-hidden="true">
-					{data.cover ? (
-						<Image src={data.cover} alt="" width={168} height={126} />
-					) : (
-						<span class="chip" />
-					)}
+					<Image src={data.cover} alt="" width={168} height={126} />
 				</a>
 				<div>
 					<a href={`/projects/${id}`}>{data.title}</a>

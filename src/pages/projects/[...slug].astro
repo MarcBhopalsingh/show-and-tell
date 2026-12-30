@@ -20,7 +20,7 @@ const { title, summary, cover, date, link, repo } = project.data;
 <Layout title={title} description={summary}>
 	<article>
 		<div class="intro">
-			{cover && <Image src={cover} alt="" width={168} height={126} />}
+			<Image src={cover} alt="" width={168} height={126} />
 			<div>
 				<h1>{title}</h1>
 				<p>{summary}</p>

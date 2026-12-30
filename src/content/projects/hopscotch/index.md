@@ -3,7 +3,6 @@ title: Hopscotch
 summary: A daily word game
 cover: ./hopscotch.svg
 date: 2026-12-17
-featured: true
 link: https://hopscotch.bhopalsingh.com/
 ---
 
